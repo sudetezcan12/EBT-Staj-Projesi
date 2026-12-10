@@ -67,22 +67,15 @@ Web uygulaması `http://localhost:3000` adresinde açılır. Geliştirme API adr
 
 ## Ekran görüntüleri
 
-Uygulamanın giriş, taşıtan ve taşıyan panellerinden örnek ekranlar:
+Bildirim penceresi içermeyen ekranlar:
 
-| Giriş | Taşıtan paneli |
+| Giriş ekranı | Taşıtan genel bakış |
 |---|---|
 | <img src="docs/screenshots/165306.png" alt="Giriş ekranı" width="100%"> | <img src="docs/screenshots/165509.png" alt="Taşıtan genel bakış paneli" width="100%"> |
-| **Giriş ekranı** | **Genel bakış** |
-| <img src="docs/screenshots/165523.png" alt="Başvurularım ekranı" width="100%"> | <img src="docs/screenshots/165516.png" alt="Yeni kapasite başvurusu ekranı" width="100%"> |
-| **Başvurularım** | **Yeni kapasite başvurusu** |
-| <img src="docs/screenshots/165535.png" alt="Tahsilat takibi ekranı" width="100%"> | <img src="docs/screenshots/165556.png" alt="Taşıyan yönetim paneli" width="100%"> |
-| **Tahsilat takibi** | **Taşıyan yönetim paneli** |
-| <img src="docs/screenshots/165602.png" alt="Kullanıcı ve rol yönetimi ekranı" width="100%"> | <img src="docs/screenshots/165611.png" alt="Kapasite başvurusu onayları ekranı" width="100%"> |
-| **Kullanıcı ve rol yönetimi** | **Başvuru onayları** |
-| <img src="docs/screenshots/165617.png" alt="Tahsisat ve fatura ekranı" width="100%"> | |
-| **Tahsisat ve fatura** | |
 
-Görseller, staj prototipinin örnek arayüz akışlarını gösterir. Ekranlarda yer alan kayıtlar demo verileridir.
+| Taşıyan yönetim paneli | Kullanıcı ve rol yönetimi |
+|---|---|
+| <img src="docs/screenshots/165556.png" alt="Taşıyan yönetim paneli" width="100%"> | <img src="docs/screenshots/165602.png" alt="Kullanıcı ve rol yönetimi ekranı" width="100%"> |
 
 ## Güvenlik ve kapsam
 
