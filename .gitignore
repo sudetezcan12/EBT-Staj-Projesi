@@ -1,0 +1,35 @@
+# .NET build output and IDE state
+**/bin/
+**/obj/
+.vs/
+.idea/
+*.user
+*.suo
+TestResults/
+*.log
+
+# JavaScript dependencies and generated builds
+**/node_modules/
+**/build/
+**/dist/
+.expo/
+
+# Local configuration and credentials
+**/appsettings.json
+**/appsettings.*.json
+!**/appsettings.Example.json
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Local databases and backups
+*.db
+*.db-shm
+*.db-wal
+*.bak
+*.dump
+*.sql
