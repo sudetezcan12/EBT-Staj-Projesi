@@ -67,15 +67,27 @@ Web uygulaması `http://localhost:3000` adresinde açılır. Geliştirme API adr
 
 ## Ekran görüntüleri
 
-Bildirim penceresi içermeyen ekranlar:
+Her görselin başlığı, uygulamadaki ilgili ekranla eşleştirilmiştir:
 
 | Giriş ekranı | Taşıtan genel bakış |
 |---|---|
-| <img src="docs/screenshots/165306.png" alt="Giriş ekranı" width="100%"> | <img src="docs/screenshots/165509.png" alt="Taşıtan genel bakış paneli" width="100%"> |
+| <img src="docs/screenshots/165306.png" alt="Giriş ekranı" width="100%"> | <img src="docs/screenshots/165509.png" alt="Taşıtan genel bakış" width="100%"> |
 
-| Taşıyan yönetim paneli | Kullanıcı ve rol yönetimi |
+| Başvurularım | Yeni Kapasite Başvurusu |
 |---|---|
-| <img src="docs/screenshots/165556.png" alt="Taşıyan yönetim paneli" width="100%"> | <img src="docs/screenshots/165602.png" alt="Kullanıcı ve rol yönetimi ekranı" width="100%"> |
+| <img src="docs/screenshots/165523.png" alt="Başvurularım" width="100%"> | <img src="docs/screenshots/165516.png" alt="Yeni kapasite başvurusu" width="100%"> |
+
+| Tahsilat Takibi | Taşıyıcı paneli: Genel Bakış |
+|---|---|
+| <img src="docs/screenshots/165535.png" alt="Tahsilat takibi" width="100%"> | <img src="docs/screenshots/165556.png" alt="Taşıyıcı paneli genel bakış" width="100%"> |
+
+| Kullanıcı ve Rol Yönetimi | Kapasite Başvurusu Onayları |
+|---|---|
+| <img src="docs/screenshots/165602.png" alt="Kullanıcı ve rol yönetimi" width="100%"> | <img src="docs/screenshots/165611.png" alt="Başvuru onayları" width="100%"> |
+
+| Tahsisat ve Fatura |
+|---|
+| <img src="docs/screenshots/165617.png" alt="Tahsisat ve fatura" width="50%"> |
 
 ## Güvenlik ve kapsam
 
